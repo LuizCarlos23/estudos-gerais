@@ -1,10 +1,6 @@
----
-aliases:
-  - "Switch Patterns e Guards"
----
 # Switch Patterns e Guards
 
-> [[Java Moderno 17-21 MOC]] | [[Controle de Fluxo]]
+> [[00 - Java Moderno 17-21 MOC]] | [[04 - Controle de Fluxo]]
 
 ## 📖 Switch Expression (Java 14)
 
@@ -281,6 +277,6 @@ switch (obj) {
 
 ## 🔗 Relacionado
 
-- [[Pattern Matching]]
-- [[Controle de Fluxo]]
-- [[Sealed Classes]]
+- [[03 - Pattern Matching]]
+- [[04 - Controle de Fluxo]]
+- [[02 - Sealed Classes]]

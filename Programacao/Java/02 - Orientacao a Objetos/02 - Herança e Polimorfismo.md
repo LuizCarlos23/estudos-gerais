@@ -1,10 +1,6 @@
----
-aliases:
-  - "Herança e Polimorfismo"
----
 # Herança e Polimorfismo
 
-> [[Classes e Objetos]] | [[Interfaces e Classes Abstratas]]
+> [[01 - Classes e Objetos]] | [[03 - Interfaces e Classes Abstratas]]
 
 ## 📖 Herança (Inheritance)
 
@@ -248,6 +244,6 @@ public class Carro {
 
 ## 🔗 Relacionado
 
-- [[Classes e Objetos]]
+- [[01 - Classes e Objetos]]
 - [[Interfaces e Classes Abstrtas]]
 - [[Java Moderno 17-21 - Sealed Classes]]

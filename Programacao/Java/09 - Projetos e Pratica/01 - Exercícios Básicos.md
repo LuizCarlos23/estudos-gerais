@@ -1,10 +1,6 @@
----
-aliases:
-  - "Exercícios Básicos"
----
 # Exercícios Básicos
 
-> [[Projetos e Prática MOC]] | [[Fundamentos MOC]]
+> [[00 - Projetos e Prática MOC]] | [[00 - Fundamentos MOC]]
 
 ## 📝 Variáveis e Tipos
 
@@ -262,6 +258,6 @@ public class Biblioteca {
 
 ## 🔗 Relacionado
 
-- [[Exercícios Intermediários]]
-- [[Mini-Projetos]]
-- [[Fundamentos MOC]]
+- [[02 - Exercícios Intermediários]]
+- [[04 - Mini-Projetos]]
+- [[00 - Fundamentos MOC]]

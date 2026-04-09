@@ -1,10 +1,6 @@
----
-aliases:
-  - "Executors e Thread Pools"
----
 # Executors e Thread Pools
 
-> [[Threads Básico]] | [[CompletableFuture]]
+> [[01 - Threads Básico]] | [[03 - CompletableFuture]]
 
 ## 📖 Executor Framework
 
@@ -246,6 +242,6 @@ try {
 
 ## 🔗 Relacionado
 
-- [[Threads Básico]]
-- [[CompletableFuture]]
-- [[Virtual Threads]]
+- [[01 - Threads Básico]]
+- [[03 - CompletableFuture]]
+- [[05 - Virtual Threads]]

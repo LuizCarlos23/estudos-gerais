@@ -1,10 +1,6 @@
----
-aliases:
-  - "Variáveis e Tipos de Dados"
----
 # Variáveis e Tipos de Dados
 
-> [[Fundamentos MOC]] | [[Operadores]]
+> [[00 - Fundamentos MOC]] | [[03 - Operadores]]
 
 ## 📖 O que são Variáveis?
 
@@ -196,5 +192,5 @@ byte b = (byte) valor;  // -126 (overflow!)
 
 ## 🔗 Relacionado
 
-- [[Operadores]]
-- [[Arrays e Strings Básicas]]
+- [[03 - Operadores]]
+- [[05 - Arrays e Strings Básicas]]

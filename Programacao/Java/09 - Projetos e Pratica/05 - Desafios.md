@@ -1,10 +1,6 @@
----
-aliases:
-  - "Desafios"
----
 # Desafios
 
-> [[Projetos e Prática MOC]] | [[Mini-Projetos]]
+> [[00 - Projetos e Prática MOC]] | [[04 - Mini-Projetos]]
 
 ## 🏆 Desafios de Código
 
@@ -231,6 +227,6 @@ Para cada desafio completado:
 
 ## 🔗 Relacionado
 
-- [[Mini-Projetos]]
-- [[Exercícios Avançados]]
-- [[Boas Práticas e Padrões MOC]]
+- [[04 - Mini-Projetos]]
+- [[03 - Exercícios Avançados]]
+- [[00 - Boas Práticas e Padrões MOC]]

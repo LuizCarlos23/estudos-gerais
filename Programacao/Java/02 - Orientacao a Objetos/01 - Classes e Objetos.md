@@ -1,10 +1,6 @@
----
-aliases:
-  - "Classes e Objetos"
----
 # Classes e Objetos
 
-> [[Orientação a Objetos MOC]] | [[Herança e Polimorfismo]]
+> [[00 - Orientação a Objetos MOC]] | [[02 - Herança e Polimorfismo]]
 
 ## 📖 O que são Classes?
 
@@ -289,6 +285,6 @@ p1.equals(p2);     // true (conteúdo igual)
 
 ## 🔗 Relacionado
 
-- [[Herança e Polimorfismo]]
-- [[Interfaces e Classes Abstratas]]
-- [[Encapsulamento e Composição]]
+- [[02 - Herança e Polimorfismo]]
+- [[03 - Interfaces e Classes Abstratas]]
+- [[04 - Encapsulamento e Composição]]

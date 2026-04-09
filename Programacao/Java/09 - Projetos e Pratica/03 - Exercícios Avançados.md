@@ -1,10 +1,6 @@
----
-aliases:
-  - "Exercícios Avançados"
----
 # Exercícios Avançados
 
-> [[Exercícios Intermediários]] | [[Projetos e Prática MOC]]
+> [[02 - Exercícios Intermediários]] | [[00 - Projetos e Prática MOC]]
 
 ## 📝 Concorrência
 
@@ -317,6 +313,6 @@ remote.pressUndo();
 
 ## 🔗 Relacionado
 
-- [[Mini-Projetos]]
-- [[Desafios]]
-- [[Java Avançado MOC]]
+- [[04 - Mini-Projetos]]
+- [[05 - Desafios]]
+- [[00 - Java Avançado MOC]]

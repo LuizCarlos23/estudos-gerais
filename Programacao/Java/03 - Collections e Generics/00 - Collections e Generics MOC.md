@@ -1,20 +1,16 @@
----
-aliases:
-  - Collections e Generics MOC
----
 # Collections e Generics
 
-> [[Java MOC]] | [[Orientação a Objetos MOC]] | [[APIs Essenciais]]
+> [[Java MOC]] | [[00 - Orientação a Objetos MOC]] | [[APIs Essenciais]]
 
 Guia completo de Collections Framework e Generics em Java.
 
 ## 📚 Tópicos
 
-1. [[Interface Collection e List]]
-2. [[Set e Map]]
-3. [[Generics]]
-4. [[Stream API]]
-5. [[Comparable e Comparator]]
+1. [[01 - Interface Collection e List]]
+2. [[02 - Set e Map]]
+3. [[03 - Generics]]
+4. [[04 - Stream API]]
+5. [[05 - Comparable e Comparator]]
 
 ## 🏗️ Hierarquia
 
@@ -61,7 +57,7 @@ Map (não é Collection, mas parte do framework)
 
 ## 🔗 Relacionado
 
-- [[Interface Collection e List]]
-- [[Set e Map]]
-- [[Generics]]
-- [[Stream API]]
+- [[01 - Interface Collection e List]]
+- [[02 - Set e Map]]
+- [[03 - Generics]]
+- [[04 - Stream API]]

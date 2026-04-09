@@ -1,10 +1,6 @@
----
-aliases:
-  - "CompletableFuture"
----
 # CompletableFuture
 
-> [[Executors e Thread Pools]] | [[Concorrência e Performance MOC]]
+> [[02 - Executors e Thread Pools]] | [[00 - Concorrência e Performance MOC]]
 
 ## 📖 CompletableFuture
 
@@ -271,6 +267,6 @@ all.thenAccept(produtos -> System.out.println("Encontrados: " + produtos.size())
 
 ## 🔗 Relacionado
 
-- [[Executors e Thread Pools]]
-- [[Virtual Threads]]
-- [[Concorrência e Performance MOC]]
+- [[02 - Executors e Thread Pools]]
+- [[05 - Virtual Threads]]
+- [[00 - Concorrência e Performance MOC]]

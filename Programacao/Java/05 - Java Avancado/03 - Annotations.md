@@ -1,10 +1,6 @@
----
-aliases:
-  - "Annotations"
----
 # Annotations
 
-> [[Java Avançado MOC]] | [[Reflection]]
+> [[00 - Java Avançado MOC]] | [[02 - Reflection]]
 
 ## 📖 O que são Annotations?
 
@@ -317,6 +313,6 @@ void processar(@NotNull String input) throws @Critical IOException { }
 
 ## 🔗 Relacionado
 
-- [[Reflection]]
-- [[Java Avançado MOC]]
+- [[02 - Reflection]]
+- [[00 - Java Avançado MOC]]
 - [[Boas Práticas e Padrões]]

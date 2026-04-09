@@ -1,10 +1,6 @@
----
-aliases:
-  - "Exercícios Intermediários"
----
 # Exercícios Intermediários
 
-> [[Exercícios Básicos]] | [[Projetos e Prática MOC]]
+> [[01 - Exercícios Básicos]] | [[00 - Projetos e Prática MOC]]
 
 ## 📝 Collections e Generics
 
@@ -251,6 +247,6 @@ diaDaSemana(nascimento);  // TUESDAY
 
 ## 🔗 Relacionado
 
-- [[Exercícios Avançados]]
-- [[Mini-Projetos]]
-- [[Collections e Generics MOC]]
+- [[03 - Exercícios Avançados]]
+- [[04 - Mini-Projetos]]
+- [[00 - Collections e Generics MOC]]

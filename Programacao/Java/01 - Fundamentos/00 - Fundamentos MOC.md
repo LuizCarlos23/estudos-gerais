@@ -1,19 +1,15 @@
----
-aliases:
-  - Fundamentos MOC
----
 # Fundamentos do Java
 
 Visão geral dos fundamentos do Java, do "Hello World" até conceitos intermediários.
 
 ## 📚 Tópicos
 
-1. [[Introdução ao Java e JVM]]
-2. [[Variáveis e Tipos de Dados]]
-3. [[Operadores]]
-4. [[Controle de Fluxo]]
-5. [[Arrays e Strings Básicas]]
-6. [[Métodos e Escopo]]
+1. [[01 - Introdução ao Java e JVM]]
+2. [[02 - Variáveis e Tipos de Dados]]
+3. [[03 - Operadores]]
+4. [[04 - Controle de Fluxo]]
+5. [[05 - Arrays e Strings Básicas]]
+6. [[06 - Métodos e Escopo]]
 
 ## 🚀 Introdução Rápida
 

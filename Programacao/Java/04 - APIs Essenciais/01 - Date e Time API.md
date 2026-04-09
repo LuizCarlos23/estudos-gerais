@@ -1,10 +1,6 @@
----
-aliases:
-  - "Date e Time API"
----
 # Date e Time API
 
-> [[APIs Essenciais MOC]] | [[Fundamentos MOC]]
+> [[00 - APIs Essenciais MOC]] | [[00 - Fundamentos MOC]]
 
 ## 📖 java.time (Java 8+)
 
@@ -272,6 +268,6 @@ Date date2 = Date.from(instant);
 
 ## 🔗 Relacionado
 
-- [[APIs Essenciais MOC]]
-- [[Optional]]
-- [[Exception Handling]]
+- [[00 - APIs Essenciais MOC]]
+- [[02 - Optional]]
+- [[03 - Exception Handling]]

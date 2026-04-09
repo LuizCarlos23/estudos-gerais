@@ -1,10 +1,6 @@
----
-aliases:
-  - "Exception Handling"
----
 # Exception Handling
 
-> [[APIs Essenciais MOC]] | [[Fundamentos MOC]]
+> [[00 - APIs Essenciais MOC]] | [[00 - Fundamentos MOC]]
 
 ## 📖 O que são Exceptions?
 
@@ -307,6 +303,6 @@ public Optional<String> buscar(String id) {
 
 ## 🔗 Relacionado
 
-- [[APIs Essenciais MOC]]
-- [[Optional]]
+- [[00 - APIs Essenciais MOC]]
+- [[02 - Optional]]
 - [[Boas Práticas e Padrões]]

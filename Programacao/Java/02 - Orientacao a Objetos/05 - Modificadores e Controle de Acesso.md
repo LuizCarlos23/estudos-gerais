@@ -1,10 +1,6 @@
----
-aliases:
-  - "Modificadores e Controle de Acesso"
----
 # Modificadores e Controle de Acesso
 
-> [[Classes e Objetos]] | [[Encapsulamento e Composição]]
+> [[01 - Classes e Objetos]] | [[04 - Encapsulamento e Composição]]
 
 ## 📖 Modificadores de Acesso
 
@@ -248,6 +244,6 @@ protected synchronized void metodo() { }
 
 ## 🔗 Relacionado
 
-- [[Classes e Objetos]]
-- [[Encapsulamento e Composição]]
+- [[01 - Classes e Objetos]]
+- [[04 - Encapsulamento e Composição]]
 - [[Concorrência e Performance]]

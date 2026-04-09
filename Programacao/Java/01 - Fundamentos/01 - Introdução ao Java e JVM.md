@@ -1,10 +1,6 @@
----
-aliases:
-  - "Introdução ao Java e JVM"
----
 # Introdução ao Java e JVM
 
-> [[Fundamentos MOC]] | [[Variáveis e Tipos de Dados]]
+> [[00 - Fundamentos MOC]] | [[02 - Variáveis e Tipos de Dados]]
 
 ## 📖 História
 
@@ -112,5 +108,5 @@ sdk default java 21.0.2-tem
 
 ## 🔗 Relacionado
 
-- [[Variáveis e Tipos de Dados]]
+- [[02 - Variáveis e Tipos de Dados]]
 - [[Java Moderno 17-21]]

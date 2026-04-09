@@ -1,21 +1,17 @@
----
-aliases:
-  - Java Moderno 17-21 MOC
----
 # Java Moderno 17-21
 
-> [[Java MOC]] | [[Java Avançado MOC]]
+> [[Java MOC]] | [[00 - Java Avançado MOC]]
 
 Features das versões LTS 17 e 21, e intermediárias.
 
 ## 📚 Tópicos
 
-1. [[Records]]
-2. [[Sealed Classes]]
-3. [[Pattern Matching]]
-4. [[Switch Patterns e Guards]]
-5. [[Virtual Threads]]
-6. [[Outras Features 17-21]]
+1. [[01 - Records]]
+2. [[02 - Sealed Classes]]
+3. [[03 - Pattern Matching]]
+4. [[04 - Switch Patterns e Guards]]
+5. [[05 - Virtual Threads]]
+6. [[06 - Outras Features 17-21]]
 
 ## 🎯 Timeline Java 17 → 21
 
@@ -35,7 +31,7 @@ Features das versões LTS 17 e 21, e intermediárias.
 
 ## 🔗 Relacionado
 
-- [[Records]]
-- [[Sealed Classes]]
-- [[Pattern Matching]]
-- [[Virtual Threads]]
+- [[01 - Records]]
+- [[02 - Sealed Classes]]
+- [[03 - Pattern Matching]]
+- [[05 - Virtual Threads]]

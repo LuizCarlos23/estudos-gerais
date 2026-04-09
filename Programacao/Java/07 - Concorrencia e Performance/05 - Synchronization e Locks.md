@@ -1,10 +1,6 @@
----
-aliases:
-  - "Synchronization e Locks"
----
 # Synchronization e Locks
 
-> [[Threads Básico]] | [[Concurrent Collections]]
+> [[01 - Threads Básico]] | [[04 - Concurrent Collections]]
 
 ## 📖 Synchronized
 
@@ -261,6 +257,6 @@ public void run() {
 
 ## 🔗 Relacionado
 
-- [[Threads Básico]]
-- [[Concurrent Collections]]
-- [[Virtual Threads]]
+- [[01 - Threads Básico]]
+- [[04 - Concurrent Collections]]
+- [[05 - Virtual Threads]]

@@ -1,10 +1,6 @@
----
-aliases:
-  - "Clean Code"
----
 # Clean Code
 
-> [[Boas Práticas e Padrões MOC]] | [[SOLID Principles]]
+> [[00 - Boas Práticas e Padrões MOC]] | [[01 - SOLID Principles]]
 
 ## 📖 Princípios de Código Limpo
 
@@ -319,6 +315,6 @@ void deveEnviarEmailAoFinalizarPedido() {
 
 ## 🔗 Relacionado
 
-- [[SOLID Principles]]
-- [[Design Patterns]]
+- [[01 - SOLID Principles]]
+- [[03 - Design Patterns]]
 - [[Refatoração]]

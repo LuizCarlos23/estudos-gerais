@@ -1,10 +1,6 @@
----
-aliases:
-  - "Interface Collection e List"
----
 # Interface Collection e List
 
-> [[Collections e Generics MOC]] | [[Set e Map]]
+> [[00 - Collections e Generics MOC]] | [[02 - Set e Map]]
 
 ## 📖 Interface Collection
 
@@ -182,6 +178,6 @@ nomes.sort(Comparator.comparing(String::length));
 
 ## 🔗 Relacionado
 
-- [[Set e Map]]
-- [[Generics]]
-- [[Stream API]]
+- [[02 - Set e Map]]
+- [[03 - Generics]]
+- [[04 - Stream API]]

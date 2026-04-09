@@ -1,10 +1,6 @@
----
-aliases:
-  - "Generics Avançado"
----
 # Generics Avançado
 
-> [[Java Avançado MOC]] | [[Collections e Generics MOC]]
+> [[00 - Java Avançado MOC]] | [[00 - Collections e Generics MOC]]
 
 ## 🔒 Wildcards Avançados
 
@@ -272,6 +268,6 @@ public class UsuarioRepository extends AbstractJpaRepository<Usuario, Long> {
 
 ## 🔗 Relacionado
 
-- [[Collections e Generics MOC]]
-- [[Reflection]]
+- [[00 - Collections e Generics MOC]]
+- [[02 - Reflection]]
 - [[Java Moderno 17-21]]

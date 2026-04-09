@@ -1,10 +1,6 @@
----
-aliases:
-  - "Records"
----
 # Records
 
-> [[Java Moderno 17-21 MOC]] | [[Classes e Objetos]]
+> [[00 - Java Moderno 17-21 MOC]] | [[01 - Classes e Objetos]]
 
 ## 📖 O que são Records? (Java 16+, padrão no 17+)
 
@@ -329,6 +325,6 @@ public record Multiplicacao() implements Operacao {
 
 ## 🔗 Relacionado
 
-- [[Classes e Objetos]]
-- [[Pattern Matching]]
-- [[Java Moderno 17-21 MOC]]
+- [[01 - Classes e Objetos]]
+- [[03 - Pattern Matching]]
+- [[00 - Java Moderno 17-21 MOC]]

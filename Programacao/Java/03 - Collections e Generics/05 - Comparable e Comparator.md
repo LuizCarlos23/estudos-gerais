@@ -1,10 +1,6 @@
----
-aliases:
-  - "Comparable e Comparator"
----
 # Comparable e Comparator
 
-> [[Collections e Generics MOC]] | [[Interface Collection e List]]
+> [[00 - Collections e Generics MOC]] | [[01 - Interface Collection e List]]
 
 ## 📖 Ordenação em Java
 
@@ -230,6 +226,6 @@ mapa.put("B", 2);
 
 ## 🔗 Relacionado
 
-- [[Interface Collection e List]]
-- [[Set e Map]]
-- [[Stream API]]
+- [[01 - Interface Collection e List]]
+- [[02 - Set e Map]]
+- [[04 - Stream API]]

@@ -1,10 +1,6 @@
----
-aliases:
-  - "Métodos e Escopo"
----
 # Métodos e Escopo
 
-> [[Arrays e Strings Básicas]] | [[Orientação a Objetos]]
+> [[05 - Arrays e Strings Básicas]] | [[Orientação a Objetos]]
 
 ## 📖 O que são Métodos?
 

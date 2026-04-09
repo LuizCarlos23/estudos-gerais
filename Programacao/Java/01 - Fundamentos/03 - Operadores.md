@@ -1,10 +1,6 @@
----
-aliases:
-  - "Operadores"
----
 # Operadores
 
-> [[Variáveis e Tipos de Dados]] | [[Controle de Fluxo]]
+> [[02 - Variáveis e Tipos de Dados]] | [[04 - Controle de Fluxo]]
 
 ## 📖 Tipos de Operadores
 
@@ -198,5 +194,5 @@ int total = (5 + 3) * 2;  // 16
 
 ## 🔗 Relacionado
 
-- [[Controle de Fluxo]]
+- [[04 - Controle de Fluxo]]
 - [[Orientação a Objetos]]

@@ -1,20 +1,16 @@
----
-aliases:
-  - Orientação a Objetos MOC
----
 # Orientação a Objetos
 
-> [[Java MOC]] | [[Fundamentos MOC]] | [[Collections e Generics]]
+> [[Java MOC]] | [[00 - Fundamentos MOC]] | [[Collections e Generics]]
 
 Visão geral de OOP em Java.
 
 ## 📚 Tópicos
 
-1. [[Classes e Objetos]]
-2. [[Herança e Polimorfismo]]
+1. [[01 - Classes e Objetos]]
+2. [[02 - Herança e Polimorfismo]]
 3. [[Interfaces e Classes Abstrtas]]
-4. [[Encapsulamento e Composição]]
-5. [[Modificadores e Controle de Acesso]]
+4. [[04 - Encapsulamento e Composição]]
+5. [[05 - Modificadores e Controle de Acesso]]
 
 ## 🎯 Pilares do OOP
 
@@ -46,6 +42,6 @@ Pessoa p = new Pessoa();
 
 ## 🔗 Relacionado
 
-- [[Classes e Objetos]] - Comece aqui
-- [[Herança e Polimorfismo]]
-- [[Interfaces e Classes Abstratas]]
+- [[01 - Classes e Objetos]] - Comece aqui
+- [[02 - Herança e Polimorfismo]]
+- [[03 - Interfaces e Classes Abstratas]]

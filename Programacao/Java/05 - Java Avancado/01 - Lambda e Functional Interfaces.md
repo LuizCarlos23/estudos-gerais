@@ -1,10 +1,6 @@
----
-aliases:
-  - "Lambda e Functional Interfaces"
----
 # Lambda e Functional Interfaces
 
-> [[Java Avançado MOC]] | [[Collections e Generics MOC]]
+> [[00 - Java Avançado MOC]] | [[00 - Collections e Generics MOC]]
 
 ## 📖 Lambdas (Java 8+)
 
@@ -227,6 +223,6 @@ IntFunction<Integer> func = x -> x * multiplicador;
 
 ## 🔗 Relacionado
 
-- [[Java Avançado MOC]]
-- [[Stream API]]
+- [[00 - Java Avançado MOC]]
+- [[04 - Stream API]]
 - [[Java Moderno 17-21]]

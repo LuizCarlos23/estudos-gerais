@@ -1,7 +1,3 @@
----
-aliases:
-  - Concorrência e Performance MOC
----
 # Concorrência e Performance
 
 > [[Java MOC]] | [[Java Moderno 17-21]]
@@ -10,12 +6,12 @@ Guia de programação concorrente e otimização em Java.
 
 ## 📚 Tópicos
 
-1. [[Threads Básico]]
-2. [[Executors e Thread Pools]]
-3. [[CompletableFuture]]
-4. [[Concurrent Collections]]
-5. [[Synchronization e Locks]]
-6. [[Virtual Threads]]
+1. [[01 - Threads Básico]]
+2. [[02 - Executors e Thread Pools]]
+3. [[03 - CompletableFuture]]
+4. [[04 - Concurrent Collections]]
+5. [[05 - Synchronization e Locks]]
+6. [[05 - Virtual Threads]]
 
 ## 🎯 Conceitos
 
@@ -32,7 +28,7 @@ Guia de programação concorrente e otimização em Java.
 
 ## 🔗 Relacionado
 
-- [[Threads Básico]]
-- [[Executors e Thread Pools]]
-- [[CompletableFuture]]
-- [[Virtual Threads]]
+- [[01 - Threads Básico]]
+- [[02 - Executors e Thread Pools]]
+- [[03 - CompletableFuture]]
+- [[05 - Virtual Threads]]

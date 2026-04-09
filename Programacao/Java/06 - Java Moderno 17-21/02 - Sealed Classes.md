@@ -1,10 +1,6 @@
----
-aliases:
-  - "Sealed Classes"
----
 # Sealed Classes
 
-> [[Java Moderno 17-21 MOC]] | [[Herança e Polimorfismo]]
+> [[00 - Java Moderno 17-21 MOC]] | [[02 - Herança e Polimorfismo]]
 
 ## 📖 O que são Sealed Classes? (Java 17)
 
@@ -255,6 +251,6 @@ long calcularTamanho(FileSystemNode node) {
 
 ## 🔗 Relacionado
 
-- [[Herança e Polimorfismo]]
-- [[Records]]
-- [[Pattern Matching]]
+- [[02 - Herança e Polimorfismo]]
+- [[01 - Records]]
+- [[03 - Pattern Matching]]

@@ -1,10 +1,6 @@
----
-aliases:
-  - "Generics"
----
 # Generics
 
-> [[Collections e Generics MOC]] | [[Interface Collection e List]]
+> [[00 - Collections e Generics MOC]] | [[01 - Interface Collection e List]]
 
 ## 📖 O que são Generics?
 
@@ -231,6 +227,6 @@ List<String> nomes = pessoas.stream()
 
 ## 🔗 Relacionado
 
-- [[Interface Collection e List]]
-- [[Set e Map]]
+- [[01 - Interface Collection e List]]
+- [[02 - Set e Map]]
 - [[Java Avançado - Reflection]]

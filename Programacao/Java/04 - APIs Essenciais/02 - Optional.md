@@ -1,10 +1,6 @@
----
-aliases:
-  - "Optional"
----
 # Optional
 
-> [[APIs Essenciais MOC]] | [[Exception Handling]]
+> [[00 - APIs Essenciais MOC]] | [[03 - Exception Handling]]
 
 ## 📖 O que é Optional?
 
@@ -220,6 +216,6 @@ Optional<String> nome = Optional.of("João");  // Desnecessário
 
 ## 🔗 Relacionado
 
-- [[Exception Handling]]
-- [[APIs Essenciais MOC]]
-- [[Stream API]]
+- [[03 - Exception Handling]]
+- [[00 - APIs Essenciais MOC]]
+- [[04 - Stream API]]

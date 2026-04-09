@@ -1,10 +1,6 @@
----
-aliases:
-  - "Threads Básico"
----
 # Threads Básico
 
-> [[Concorrência e Performance MOC]] | [[Executors e Thread Pools]]
+> [[00 - Concorrência e Performance MOC]] | [[02 - Executors e Thread Pools]]
 
 ## 📖 O que são Threads?
 
@@ -253,6 +249,6 @@ public class Shared {
 
 ## 🔗 Relacionado
 
-- [[Executors e Thread Pools]]
-- [[Synchronization e Locks]]
-- [[Virtual Threads]]
+- [[02 - Executors e Thread Pools]]
+- [[05 - Synchronization e Locks]]
+- [[05 - Virtual Threads]]

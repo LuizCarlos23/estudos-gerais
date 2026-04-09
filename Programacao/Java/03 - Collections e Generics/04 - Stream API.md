@@ -1,10 +1,6 @@
----
-aliases:
-  - "Stream API"
----
 # Stream API
 
-> [[Collections e Generics MOC]] | [[Java Avançado - Lambda e Functional Interfaces]]
+> [[00 - Collections e Generics MOC]] | [[Java Avançado - Lambda e Functional Interfaces]]
 
 ## 📖 O que são Streams?
 
@@ -372,5 +368,5 @@ Map<String, Map<String, Double>> analise = funcionarios.stream()
 ## 🔗 Relacionado
 
 - [[Java Avançado - Lambda e Functional Interfaces]]
-- [[Interface Collection e List]]
+- [[01 - Interface Collection e List]]
 - [[Java Moderno 17-21]]

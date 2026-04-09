@@ -1,10 +1,6 @@
----
-aliases:
-  - "Reflection"
----
 # Reflection
 
-> [[Java Avançado MOC]] | [[Annotations]]
+> [[00 - Java Avançado MOC]] | [[03 - Annotations]]
 
 ## 📖 O que é Reflection?
 
@@ -266,6 +262,6 @@ String nome = (String) handle.get(pessoa);
 
 ## 🔗 Relacionado
 
-- [[Annotations]]
-- [[Java Avançado MOC]]
+- [[03 - Annotations]]
+- [[00 - Java Avançado MOC]]
 - [[Java Moderno 17-21]]

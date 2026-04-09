@@ -1,10 +1,6 @@
----
-aliases:
-  - "Mini-Projetos"
----
 # Mini-Projetos
 
-> [[Projetos e Prática MOC]] | [[Exercícios Avançados]]
+> [[00 - Projetos e Prática MOC]] | [[03 - Exercícios Avançados]]
 
 ## 📖 Projetos para Praticar
 
@@ -199,6 +195,6 @@ projeto/
 
 ## 🔗 Relacionado
 
-- [[Exercícios Básicos]]
-- [[Desafios]]
-- [[Boas Práticas e Padrões MOC]]
+- [[01 - Exercícios Básicos]]
+- [[05 - Desafios]]
+- [[00 - Boas Práticas e Padrões MOC]]

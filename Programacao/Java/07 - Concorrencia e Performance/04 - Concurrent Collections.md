@@ -1,10 +1,6 @@
----
-aliases:
-  - "Concurrent Collections"
----
 # Concurrent Collections
 
-> [[Concorrência e Performance MOC]] | [[Collections e Generics MOC]]
+> [[00 - Concorrência e Performance MOC]] | [[00 - Collections e Generics MOC]]
 
 ## 📖 Coleções Thread-Safe
 
@@ -184,6 +180,6 @@ long result = acc.get();
 
 ## 🔗 Relacionado
 
-- [[Collections e Generics MOC]]
-- [[Synchronization e Locks]]
-- [[Concorrência e Performance MOC]]
+- [[00 - Collections e Generics MOC]]
+- [[05 - Synchronization e Locks]]
+- [[00 - Concorrência e Performance MOC]]

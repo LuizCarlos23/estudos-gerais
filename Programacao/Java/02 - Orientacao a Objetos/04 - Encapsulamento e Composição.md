@@ -1,10 +1,6 @@
----
-aliases:
-  - "Encapsulamento e Composição"
----
 # Encapsulamento e Composição
 
-> [[Classes e Objetos]] | [[Interfaces e Classes Abstratas]]
+> [[01 - Classes e Objetos]] | [[03 - Interfaces e Classes Abstratas]]
 
 ## 📖 Encapsulamento
 
@@ -330,6 +326,6 @@ public final class Dinheiro {  // final: não pode estender
 
 ## 🔗 Relacionado
 
-- [[Classes e Objetos]]
-- [[Interfaces e Classes Abstratas]]
+- [[01 - Classes e Objetos]]
+- [[03 - Interfaces e Classes Abstratas]]
 - [[Boas Práticas e Padrões]]

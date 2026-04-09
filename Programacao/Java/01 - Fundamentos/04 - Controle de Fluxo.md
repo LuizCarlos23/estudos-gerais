@@ -1,10 +1,6 @@
----
-aliases:
-  - "Controle de Fluxo"
----
 # Controle de Fluxo
 
-> [[Operadores]] | [[Métodos e Escopo]]
+> [[03 - Operadores]] | [[06 - Métodos e Escopo]]
 
 ## 📖 Estruturas de Controle
 
@@ -263,5 +259,5 @@ for (int i = 1; i <= 100; i++) {
 
 ## 🔗 Relacionado
 
-- [[Métodos e Escopo]]
-- [[Arrays e Strings Básicas]]
+- [[06 - Métodos e Escopo]]
+- [[05 - Arrays e Strings Básicas]]

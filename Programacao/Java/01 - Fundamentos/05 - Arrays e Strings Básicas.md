@@ -1,10 +1,6 @@
----
-aliases:
-  - "Arrays e Strings Básicas"
----
 # Arrays e Strings Básicas
 
-> [[Fundamentos MOC]] | [[Métodos e Escopo]]
+> [[00 - Fundamentos MOC]] | [[06 - Métodos e Escopo]]
 
 ## 📖 Arrays
 
@@ -259,4 +255,4 @@ s1 == s3;                  // true agora
 ## 🔗 Relacionado
 
 - [[Collections e Generics]]
-- [[Métodos e Escopo]]
+- [[06 - Métodos e Escopo]]

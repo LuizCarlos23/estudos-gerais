@@ -1,10 +1,6 @@
----
-aliases:
-  - "Outras Features 17-21"
----
 # Outras Features 17-21
 
-> [[Java Moderno 17-21 MOC]]
+> [[00 - Java Moderno 17-21 MOC]]
 
 Features adicionais nas versões 17 a 21.
 
@@ -288,6 +284,6 @@ java -Xshare:on -jar app.jar
 
 ## 🔗 Relacionado
 
-- [[Java Moderno 17-21 MOC]]
-- [[Virtual Threads]]
+- [[00 - Java Moderno 17-21 MOC]]
+- [[05 - Virtual Threads]]
 - [[Concorrência e Performance]]

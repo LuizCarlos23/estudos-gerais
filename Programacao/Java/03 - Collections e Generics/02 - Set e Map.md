@@ -1,10 +1,6 @@
----
-aliases:
-  - "Set e Map"
----
 # Set e Map
 
-> [[Interface Collection e List]] | [[Collections e Generics MOC]]
+> [[01 - Interface Collection e List]] | [[00 - Collections e Generics MOC]]
 
 ## 📖 Set
 
@@ -266,6 +262,6 @@ mapa.reversed();       // Vista reversa
 
 ## 🔗 Relacionado
 
-- [[Interface Collection e List]]
-- [[Generics]]
-- [[Stream API]]
+- [[01 - Interface Collection e List]]
+- [[03 - Generics]]
+- [[04 - Stream API]]

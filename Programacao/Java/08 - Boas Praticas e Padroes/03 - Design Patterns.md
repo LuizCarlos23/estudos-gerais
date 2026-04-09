@@ -1,10 +1,6 @@
----
-aliases:
-  - "Design Patterns"
----
 # Design Patterns
 
-> [[Boas Práticas e Padrões MOC]] | [[SOLID Principles]]
+> [[00 - Boas Práticas e Padrões MOC]] | [[01 - SOLID Principles]]
 
 ## 📖 O que são Design Patterns?
 
@@ -388,6 +384,6 @@ public class RelatorioEstoque extends Relatorio {
 
 ## 🔗 Relacionado
 
-- [[SOLID Principles]]
-- [[Clean Code]]
+- [[01 - SOLID Principles]]
+- [[02 - Clean Code]]
 - [[Refatoração]]

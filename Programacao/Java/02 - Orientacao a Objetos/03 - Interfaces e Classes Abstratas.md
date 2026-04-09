@@ -1,10 +1,6 @@
----
-aliases:
-  - "Interfaces e Classes Abstratas"
----
 # Interfaces e Classes Abstratas
 
-> [[Herança e Polimorfismo]] | [[Encapsulamento e Composição]]
+> [[02 - Herança e Polimorfismo]] | [[04 - Encapsulamento e Composição]]
 
 ## 📖 Classes Abstratas
 
@@ -286,6 +282,6 @@ int calcular(Expr e) {
 
 ## 🔗 Relacionado
 
-- [[Herança e Polimorfismo]]
-- [[Encapsulamento e Composição]]
+- [[02 - Herança e Polimorfismo]]
+- [[04 - Encapsulamento e Composição]]
 - [[Java Avançado - Lambda e Functional Interfaces]]

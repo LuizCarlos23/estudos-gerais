@@ -1,10 +1,6 @@
----
-aliases:
-  - "SOLID Principles"
----
 # SOLID Principles
 
-> [[Boas Práticas e Padrões MOC]] | [[Design Patterns]]
+> [[00 - Boas Práticas e Padrões MOC]] | [[03 - Design Patterns]]
 
 ## 📖 O que é SOLID?
 
@@ -263,6 +259,6 @@ public class PedidoService {
 
 ## 🔗 Relacionado
 
-- [[Design Patterns]]
-- [[Clean Code]]
+- [[03 - Design Patterns]]
+- [[02 - Clean Code]]
 - [[Refatoração]]

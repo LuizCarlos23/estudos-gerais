@@ -1,10 +1,6 @@
----
-aliases:
-  - "Objects Math e BigDecimal"
----
 # Objects, Math e BigDecimal
 
-> [[APIs Essenciais MOC]] | [[Fundamentos MOC]]
+> [[00 - APIs Essenciais MOC]] | [[00 - Fundamentos MOC]]
 
 ## 📖 Objects (java.util)
 
@@ -235,5 +231,5 @@ a.not();
 
 ## 🔗 Relacionado
 
-- [[APIs Essenciais MOC]]
+- [[00 - APIs Essenciais MOC]]
 - [[Fundamentos - Variáveis e Tipos de Dados]]

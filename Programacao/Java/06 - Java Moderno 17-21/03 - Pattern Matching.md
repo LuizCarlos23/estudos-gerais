@@ -1,10 +1,6 @@
----
-aliases:
-  - "Pattern Matching"
----
 # Pattern Matching
 
-> [[Java Moderno 17-21 MOC]] | [[Operadores]]
+> [[00 - Java Moderno 17-21 MOC]] | [[03 - Operadores]]
 
 ## 📖 Pattern Matching
 
@@ -258,6 +254,6 @@ String log(Evento evento) {
 
 ## 🔗 Relacionado
 
-- [[Records]]
-- [[Sealed Classes]]
-- [[Switch Patterns e Guards]]
+- [[01 - Records]]
+- [[02 - Sealed Classes]]
+- [[04 - Switch Patterns e Guards]]

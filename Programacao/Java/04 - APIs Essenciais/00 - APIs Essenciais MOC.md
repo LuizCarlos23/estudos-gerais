@@ -1,18 +1,14 @@
----
-aliases:
-  - APIs Essenciais MOC
----
 # APIs Essenciais
 
-> [[Java MOC]] | [[Fundamentos MOC]] | [[Collections e Generics MOC]]
+> [[Java MOC]] | [[00 - Fundamentos MOC]] | [[00 - Collections e Generics MOC]]
 
 APIs fundamentais que todo desenvolvedor Java deve conhecer.
 
 ## 📚 Tópicos
 
-1. [[Date e Time API]]
-2. [[Optional]]
-3. [[Exception Handling]]
+1. [[01 - Date e Time API]]
+2. [[02 - Optional]]
+3. [[03 - Exception Handling]]
 4. [[Objects e Math]]
 5. [[System e IO Básico]]
 
@@ -37,6 +33,6 @@ APIs fundamentais que todo desenvolvedor Java deve conhecer.
 
 ## 🔗 Relacionado
 
-- [[Date e Time API]]
-- [[Optional]]
-- [[Exception Handling]]
+- [[01 - Date e Time API]]
+- [[02 - Optional]]
+- [[03 - Exception Handling]]
