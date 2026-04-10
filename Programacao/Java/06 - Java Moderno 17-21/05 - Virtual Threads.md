@@ -1,6 +1,6 @@
 # Virtual Threads
 
-> [[00 - Java Moderno 17-21 MOC]] | [[Concorrência e Performance]]
+> [[00 - Java Moderno 17-21 MOC]] | [[00 - Concorrência e Performance MOC]]
 
 ## 📖 O que são Virtual Threads? (Java 21)
 
@@ -300,6 +300,6 @@ ExecutorService executor = Executors.newVirtualThreadPerTaskExecutor();
 
 ## 🔗 Relacionado
 
-- [[Concorrência e Performance]]
+- [[00 - Concorrência e Performance MOC]]
 - [[03 - CompletableFuture]]
 - [[00 - Java Moderno 17-21 MOC]]

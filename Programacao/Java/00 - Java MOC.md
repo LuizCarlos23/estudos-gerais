@@ -10,7 +10,7 @@ Fundamentos → OOP → Collections → APIs → Avançado → Moderno → Conco
 
 ## 📚 Módulos
 
-### [[01 - Fundamentos MOC]]
+### [[00 - Fundamentos MOC]]
 - [[01 - Introdução ao Java e JVM]]
 - [[02 - Variáveis e Tipos de Dados]]
 - [[03 - Operadores]]
@@ -18,33 +18,33 @@ Fundamentos → OOP → Collections → APIs → Avançado → Moderno → Conco
 - [[05 - Arrays e Strings Básicas]]
 - [[06 - Métodos e Escopo]]
 
-### [[02 - Orientação a Objetos MOC]]
+### [[00 - Orientação a Objetos MOC]]
 - [[01 - Classes e Objetos]]
 - [[02 - Herança e Polimorfismo]]
 - [[03 - Interfaces e Classes Abstratas]]
 - [[04 - Encapsulamento e Composição]]
 - [[05 - Modificadores e Controle de Acesso]]
 
-### [[03 - Collections e Generics MOC]]
+### [[00 - Collections e Generics MOC]]
 - [[01 - Interface Collection e List]]
 - [[02 - Set e Map]]
 - [[03 - Generics]]
 - [[04 - Stream API]]
 - [[05 - Comparable e Comparator]]
 
-### [[04 - APIs Essenciais MOC]]
+### [[00 - APIs Essenciais MOC]]
 - [[01 - Date e Time API]]
 - [[02 - Optional]]
 - [[03 - Exception Handling]]
 - [[04 - Objects Math e BigDecimal]]
 
-### [[05 - Java Avançado MOC]]
+### [[00 - Java Avançado MOC]]
 - [[01 - Lambda e Functional Interfaces]]
 - [[02 - Reflection]]
 - [[03 - Annotations]]
 - [[04 - Generics Avançado]]
 
-### [[06 - Java Moderno 17-21 MOC]]
+### [[00 - Java Moderno 17-21 MOC]]
 - [[01 - Records]]
 - [[02 - Sealed Classes]]
 - [[03 - Pattern Matching]]
@@ -52,7 +52,7 @@ Fundamentos → OOP → Collections → APIs → Avançado → Moderno → Conco
 - [[05 - Virtual Threads]]
 - [[06 - Outras Features 17-21]]
 
-### [[07 - Concorrência e Performance MOC]]
+### [[00 - Concorrência e Performance MOC]]
 - [[01 - Threads Básico]]
 - [[02 - Executors e Thread Pools]]
 - [[03 - CompletableFuture]]
@@ -60,12 +60,12 @@ Fundamentos → OOP → Collections → APIs → Avançado → Moderno → Conco
 - [[05 - Synchronization e Locks]]
 - [[06 - Virtual Threads]]
 
-### [[08 - Boas Práticas e Padrões MOC]]
+### [[00 - Boas Práticas e Padrões MOC]]
 - [[01 - SOLID Principles]]
 - [[02 - Clean Code]]
 - [[03 - Design Patterns]]
 
-### [[09 - Projetos e Prática MOC]]
+### [[00 - Projetos e Prática MOC]]
 - [[01 - Exercícios Básicos]]
 - [[02 - Exercícios Intermediários]]
 - [[03 - Exercícios Avançados]]

@@ -284,4 +284,4 @@ int calcular(Expr e) {
 
 - [[02 - Herança e Polimorfismo]]
 - [[04 - Encapsulamento e Composição]]
-- [[Java Avançado - Lambda e Functional Interfaces]]
+- [[01 - Lambda e Functional Interfaces]]

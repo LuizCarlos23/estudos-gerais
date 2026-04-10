@@ -1,6 +1,6 @@
 # APIs Essenciais
 
-> [[Java MOC]] | [[00 - Fundamentos MOC]] | [[00 - Collections e Generics MOC]]
+> [[00 - Java MOC]] | [[00 - Fundamentos MOC]] | [[00 - Collections e Generics MOC]]
 
 APIs fundamentais que todo desenvolvedor Java deve conhecer.
 
@@ -9,8 +9,8 @@ APIs fundamentais que todo desenvolvedor Java deve conhecer.
 1. [[01 - Date e Time API]]
 2. [[02 - Optional]]
 3. [[03 - Exception Handling]]
-4. [[Objects e Math]]
-5. [[System e IO Básico]]
+4. [[04 - Objects Math e BigDecimal]]
+5. <!-- [[System e IO Básico]] - arquivo a criar -->
 
 ## 🎯 APIs Mais Usadas
 

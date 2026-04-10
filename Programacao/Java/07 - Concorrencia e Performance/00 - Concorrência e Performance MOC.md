@@ -1,6 +1,6 @@
 # Concorrência e Performance
 
-> [[Java MOC]] | [[Java Moderno 17-21]]
+> [[00 - Java MOC]] | [[00 - Java Moderno 17-21 MOC]]
 
 Guia de programação concorrente e otimização em Java.
 

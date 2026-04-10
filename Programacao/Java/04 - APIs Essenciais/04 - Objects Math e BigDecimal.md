@@ -232,4 +232,4 @@ a.not();
 ## 🔗 Relacionado
 
 - [[00 - APIs Essenciais MOC]]
-- [[Fundamentos - Variáveis e Tipos de Dados]]
+- [[02 - Variáveis e Tipos de Dados]]

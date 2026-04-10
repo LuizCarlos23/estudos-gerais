@@ -1,6 +1,6 @@
 # Java Moderno 17-21
 
-> [[Java MOC]] | [[00 - Java Avançado MOC]]
+> [[00 - Java MOC]] | [[00 - Java Avançado MOC]]
 
 Features das versões LTS 17 e 21, e intermediárias.
 

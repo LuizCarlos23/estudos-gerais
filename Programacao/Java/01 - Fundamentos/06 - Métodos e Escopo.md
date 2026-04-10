@@ -1,6 +1,6 @@
 # Métodos e Escopo
 
-> [[05 - Arrays e Strings Básicas]] | [[Orientação a Objetos]]
+> [[05 - Arrays e Strings Básicas]] | [[00 - Orientação a Objetos MOC]]
 
 ## 📖 O que são Métodos?
 
@@ -314,5 +314,5 @@ Matematica.multiplicar(3, 4); // Classe (sem new)
 
 ## 🔗 Relacionado
 
-- [[Orientação a Objetos]]
-- [[Java Avançado - Lambda e Functional Interfaces]]
+- [[00 - Orientação a Objetos MOC]]
+- [[01 - Lambda e Functional Interfaces]]

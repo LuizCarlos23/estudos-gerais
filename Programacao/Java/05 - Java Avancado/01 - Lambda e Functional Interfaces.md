@@ -225,4 +225,4 @@ IntFunction<Integer> func = x -> x * multiplicador;
 
 - [[00 - Java Avançado MOC]]
 - [[04 - Stream API]]
-- [[Java Moderno 17-21]]
+- [[00 - Java Moderno 17-21 MOC]]

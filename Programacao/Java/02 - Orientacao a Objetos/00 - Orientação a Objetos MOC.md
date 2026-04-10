@@ -1,6 +1,6 @@
 # Orientação a Objetos
 
-> [[Java MOC]] | [[00 - Fundamentos MOC]] | [[Collections e Generics]]
+> [[00 - Java MOC]] | [[00 - Fundamentos MOC]] | [[00 - Collections e Generics MOC]]
 
 Visão geral de OOP em Java.
 
@@ -8,7 +8,7 @@ Visão geral de OOP em Java.
 
 1. [[01 - Classes e Objetos]]
 2. [[02 - Herança e Polimorfismo]]
-3. [[Interfaces e Classes Abstrtas]]
+3. [[03 - Interfaces e Classes Abstratas]]
 4. [[04 - Encapsulamento e Composição]]
 5. [[05 - Modificadores e Controle de Acesso]]
 

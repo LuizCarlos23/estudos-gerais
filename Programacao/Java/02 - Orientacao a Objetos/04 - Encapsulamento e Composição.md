@@ -328,4 +328,4 @@ public final class Dinheiro {  // final: não pode estender
 
 - [[01 - Classes e Objetos]]
 - [[03 - Interfaces e Classes Abstratas]]
-- [[Boas Práticas e Padrões]]
+- [[00 - Boas Práticas e Padrões MOC]]

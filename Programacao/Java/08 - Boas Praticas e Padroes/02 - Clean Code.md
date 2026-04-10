@@ -317,4 +317,4 @@ void deveEnviarEmailAoFinalizarPedido() {
 
 - [[01 - SOLID Principles]]
 - [[03 - Design Patterns]]
-- [[Refatoração]]
+- <!-- [[Refatoração]] - arquivo a criar -->

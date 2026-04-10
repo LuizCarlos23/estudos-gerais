@@ -195,4 +195,4 @@ int total = (5 + 3) * 2;  // 16
 ## 🔗 Relacionado
 
 - [[04 - Controle de Fluxo]]
-- [[Orientação a Objetos]]
+- [[00 - Orientação a Objetos MOC]]

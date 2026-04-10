@@ -254,5 +254,5 @@ s1 == s3;                  // true agora
 
 ## 🔗 Relacionado
 
-- [[Collections e Generics]]
+- [[00 - Collections e Generics MOC]]
 - [[06 - Métodos e Escopo]]

@@ -241,7 +241,7 @@ System.out.println(p.nome());     // Getter
 System.out.println(p);            // toString automático
 ```
 
-[[Java Moderno 17-21 - Records]]
+[[01 - Records]]
 
 ## ⚖️ Igualdade de Objetos
 

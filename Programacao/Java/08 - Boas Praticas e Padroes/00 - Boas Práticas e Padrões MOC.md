@@ -1,6 +1,6 @@
 # Boas Práticas e Padrões
 
-> [[Java MOC]] | [[00 - Java Avançado MOC]]
+> [[00 - Java MOC]] | [[00 - Java Avançado MOC]]
 
 Princípios de design, clean code e patterns essenciais.
 
@@ -9,8 +9,8 @@ Princípios de design, clean code e patterns essenciais.
 1. [[01 - SOLID Principles]]
 2. [[02 - Clean Code]]
 3. [[03 - Design Patterns]]
-4. [[Refatoração]]
-5. [[Testes Unitários]]
+4. <!-- [[Refatoração]] - arquivo a criar -->
+5. <!-- [[Testes Unitários]] - arquivo a criar -->
 
 ## 🎯 Princípios Fundamentais
 

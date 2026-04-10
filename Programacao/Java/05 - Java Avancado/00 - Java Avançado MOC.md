@@ -1,6 +1,6 @@
 # Java Avançado
 
-> [[Java MOC]] | [[Java Moderno 17-21]]
+> [[00 - Java MOC]] | [[00 - Java Moderno 17-21 MOC]]
 
 Tópicos avançados de Java: Lambdas, Reflection, Annotations, Generics avançados.
 
@@ -10,7 +10,7 @@ Tópicos avançados de Java: Lambdas, Reflection, Annotations, Generics avançad
 2. [[02 - Reflection]]
 3. [[03 - Annotations]]
 4. [[04 - Generics Avançado]]
-5. [[Enums e Classes Anônimas]]
+5. <!-- [[Enums e Classes Anônimas]] - arquivo a criar -->
 
 ## 🎯 Conceitos
 

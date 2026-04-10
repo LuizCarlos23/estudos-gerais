@@ -1,6 +1,6 @@
 # Projetos e Prática
 
-> [[Java MOC]]
+> [[00 - Java MOC]]
 
 Exercícios e projetos para praticar Java do básico ao avançado.
 

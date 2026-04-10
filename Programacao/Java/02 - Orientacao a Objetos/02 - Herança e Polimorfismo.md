@@ -212,7 +212,7 @@ public non-sealed class Passaro extends Animal { }
 | `sealed` | Só as listadas em `permits` |
 | `non-sealed` | Aberta para extensões novamente |
 
-[[Java Moderno 17-21 - Sealed Classes]]
+[[02 - Sealed Classes]]
 
 ## 🎯 Boas Práticas
 
@@ -245,5 +245,5 @@ public class Carro {
 ## 🔗 Relacionado
 
 - [[01 - Classes e Objetos]]
-- [[Interfaces e Classes Abstrtas]]
-- [[Java Moderno 17-21 - Sealed Classes]]
+- [[03 - Interfaces e Classes Abstratas]]
+- [[02 - Sealed Classes]]

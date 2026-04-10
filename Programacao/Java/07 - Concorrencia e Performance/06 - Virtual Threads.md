@@ -1,6 +1,6 @@
 # Virtual Threads
 
-> [[Java Moderno 17-21]] | [[00 - Concorrência e Performance MOC]]
+> [[00 - Java Moderno 17-21 MOC]] | [[00 - Concorrência e Performance MOC]]
 
 ## 📖 Virtual Threads (Java 21)
 
@@ -85,6 +85,6 @@ try {
 
 ## 🔗 Relacionado
 
-- [[Java Moderno 17-21]]
+- [[00 - Java Moderno 17-21 MOC]]
 - [[02 - Executors e Thread Pools]]
 - [[03 - CompletableFuture]]

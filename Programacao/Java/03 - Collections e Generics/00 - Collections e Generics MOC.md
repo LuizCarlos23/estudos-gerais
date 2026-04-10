@@ -1,6 +1,6 @@
 # Collections e Generics
 
-> [[Java MOC]] | [[00 - Orientação a Objetos MOC]] | [[APIs Essenciais]]
+> [[00 - Java MOC]] | [[00 - Orientação a Objetos MOC]] | [[00 - APIs Essenciais MOC]]
 
 Guia completo de Collections Framework e Generics em Java.
 
@@ -53,7 +53,7 @@ Map (não é Collection, mas parte do framework)
 
 - Generics garantem **type safety** em compile time
 - Stream API permite operações **declarativas**
-- Java 21 adicionou [[Sequenced Collections]]
+- Java 21 adicionou [[06 - Outras Features 17-21]]
 
 ## 🔗 Relacionado
 

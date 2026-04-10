@@ -109,4 +109,4 @@ sdk default java 21.0.2-tem
 ## 🔗 Relacionado
 
 - [[02 - Variáveis e Tipos de Dados]]
-- [[Java Moderno 17-21]]
+- [[00 - Java Moderno 17-21 MOC]]
